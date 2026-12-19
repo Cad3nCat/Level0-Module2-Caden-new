@@ -27,10 +27,31 @@ public class AnimalFarm {
 
 		/* 1. Ask the user which animal they want, then see and hear 
 		 *    the animal they chose using one of the methods below.
-		*/			 
-			
+		*/
+		Boolean counter = true;
+		while(counter = true){
+		String animal = JOptionPane.showInputDialog("Give me an animal from this list, cat cow dog duck llama");
 		/* 2. Make it so that the user can keep entering new animals. */
-
+			if(animal.equalsIgnoreCase("cat")) {
+				meow();
+			}
+			else if(animal.equalsIgnoreCase("cow")) {
+				moo();
+			}
+			else if(animal.equalsIgnoreCase("dog")) {
+				woof();
+			}
+			else if(animal.equalsIgnoreCase("duck")) {
+				quack();
+			}
+			else if(animal.equalsIgnoreCase("llama")) {
+				llamaScream();
+			}
+			String m = JOptionPane.showInputDialog("Do you want to quit yes no");
+			if(m.equalsIgnoreCase("yes")) {
+				break;
+			}
+		}
 	}
 
 	void moo() {
